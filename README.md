@@ -13,7 +13,9 @@ Better wing lights with realistic shadows for Microsoft Flight Simulator 2024.
 | iniBuilds A340-300 | Ready |
 | iniBuilds A300-600 | Ready |
 | iniBuilds A380 | Coming when it is on iniManager |
-| PMDG 737 and 777 | Planned |
+| PMDG 737-800 | Ready |
+| PMDG 737-600, -700 and -900 | Included, not tested yet |
+| PMDG 777-200ER (GE, PW and RR), -200LR, -300ER and 777F | Ready |
 | FSLabs A321neo and A321ceo | Planned |
 
 You need to own the aircraft. The mods only change its lights.
@@ -25,6 +27,8 @@ You need to own the aircraft. The mods only change its lights.
 3. Pick your planes and press Install.
 
 To remove a mod, open the plane in the installer and press Remove. New versions show up in the installer by themselves.
+
+PMDG 737 and 777: the mod is fitted to your own aircraft files. After a PMDG update, open the installer again. If it says "Aircraft changed", press Reinstall.
 
 Windows may say "Windows protected your PC", because the installer is not signed. Press "More info", then "Run anyway".
 
