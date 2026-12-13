@@ -17,6 +17,7 @@ Better wing lights with realistic shadows for Microsoft Flight Simulator 2024.
 | PMDG 737-600, -700 and -900 | Included, not tested yet |
 | PMDG 777-200ER (GE, PW and RR), -200LR, -300ER and 777F | Ready |
 | FSLabs A321neo and A321ceo | Planned |
+| Aerosoft A330-900 | Planned |
 
 You need to own the aircraft. The mods only change its lights.
 
@@ -36,4 +37,4 @@ Windows may say "Windows protected your PC", because the installer is not signed
 
 A380 3D model in the installer by [FlyByWire Simulations](https://github.com/flybywiresim/aircraft), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), shown as a simplified hologram.
 
-This is a fan project. It is not made or supported by iniBuilds, PMDG, FSLabs, Fenix or FlyByWire.
+This is a fan project. It is not made or supported by iniBuilds, PMDG, FSLabs, Aerosoft, Fenix or FlyByWire.
