@@ -17,9 +17,9 @@ Better wing lights with realistic shadows for Microsoft Flight Simulator 2024.
 | PMDG 737-600, -700 and -900 | Included, not tested yet |
 | PMDG 777-200ER (GE, PW and RR), -200LR, -300ER and 777F | Ready |
 | FSLabs A321neo (LEAP and PW) | Ready |
-| Aerosoft A330-900 | Planned |
+| Aerosoft A330-900 | Ready, with optional engine wobble |
 
-You need to own the aircraft. The mods only change its lights.
+You need to own the aircraft. The mods only change its lights. The engine wobble of the A330-900 is an extra that is off until you turn it on.
 
 ## How to install
 
@@ -29,9 +29,11 @@ You need to own the aircraft. The mods only change its lights.
 
 To remove a mod, open the plane in the installer and press Remove. New versions show up in the installer by themselves.
 
-PMDG 737, PMDG 777 and FSLabs A321neo: the mod is fitted to your own aircraft files. After an aircraft update, open the installer again. If a plane is marked "Reinstall", install it again.
+PMDG 737, PMDG 777, FSLabs A321neo and Aerosoft A330-900: the mod is fitted to your own aircraft files. After an aircraft update, open the installer again. If a plane is marked "Reinstall", install it again.
 
 FSLabs A321neo: the new lights go into two light settings files of the aircraft (`systems.cfg`, LEAP and PW). The originals are saved first. To remove this mod always use Remove in the installer, don't just delete its folder: Remove puts the original lights back. Please remove it before you ask FSLabs for support.
+
+Aerosoft A330-900: the new lights go into one light settings file of the aircraft (`systems.cfg`). If you turn on the engine wobble, the installer also changes the outside model files of the aircraft on your PC, so the engines can sway under the wing. The originals are saved first. To remove this mod always use Remove in the installer, don't just delete its folder. Please remove it before you ask Aerosoft for support.
 
 Windows may say "Windows protected your PC", because the installer is not signed. Press "More info", then "Run anyway".
 
