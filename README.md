@@ -30,7 +30,9 @@ You need to own the aircraft. The mods only change its lights.
 
 To remove a mod, open the plane in the installer and press Remove. New versions show up in the installer by themselves.
 
-PMDG 737, PMDG 777 and FSLabs A321neo: the mod is fitted to your own aircraft files. After an aircraft update, or after adding FSLabs liveries, open the installer again. If a plane is marked "Reinstall", install it again.
+PMDG 737, PMDG 777 and FSLabs A321neo: the mod is fitted to your own aircraft files. After an aircraft update, open the installer again. If a plane is marked "Reinstall", install it again.
+
+FSLabs A321neo: the new lights go into two light settings files of the aircraft (`systems.cfg`, LEAP and PW). The originals are saved first. To remove this mod always use Remove in the installer, don't just delete its folder: Remove puts the original lights back. Please remove it before you ask FSLabs for support.
 
 Windows may say "Windows protected your PC", because the installer is not signed. Press "More info", then "Run anyway".
 
