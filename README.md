@@ -16,7 +16,8 @@ Better wing lights with realistic shadows for Microsoft Flight Simulator 2024.
 | PMDG 737-800 | Ready |
 | PMDG 737-600, -700 and -900 | Included, not tested yet |
 | PMDG 777-200ER (GE, PW and RR), -200LR, -300ER and 777F | Ready |
-| FSLabs A321neo and A321ceo | Planned |
+| FSLabs A321neo (LEAP and PW) | Ready |
+| FSLabs A321ceo | Planned |
 | Aerosoft A330-900 | Planned |
 
 You need to own the aircraft. The mods only change its lights.
@@ -29,12 +30,14 @@ You need to own the aircraft. The mods only change its lights.
 
 To remove a mod, open the plane in the installer and press Remove. New versions show up in the installer by themselves.
 
-PMDG 737 and 777: the mod is fitted to your own aircraft files. After a PMDG update, open the installer again. If it says "Aircraft changed", press Reinstall.
+PMDG 737, PMDG 777 and FSLabs A321neo: the mod is fitted to your own aircraft files. After an aircraft update, or after adding FSLabs liveries, open the installer again. If a plane is marked "Reinstall", install it again.
 
 Windows may say "Windows protected your PC", because the installer is not signed. Press "More info", then "Run anyway".
 
 ## Credits
 
-A380 3D model in the installer by [FlyByWire Simulations](https://github.com/flybywiresim/aircraft), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), shown as a simplified hologram.
+A380 3D model for the picture in the installer by [FlyByWire Simulations](https://github.com/flybywiresim/aircraft), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), shown as a simplified grey render.
 
 This is a fan project. It is not made or supported by iniBuilds, PMDG, FSLabs, Aerosoft, Fenix or FlyByWire.
+
+The installer uses the Geist font (SIL Open Font License) and Lucide icons (ISC License).
