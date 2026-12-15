@@ -12,7 +12,7 @@ Better wing lights with realistic shadows for Microsoft Flight Simulator 2024.
 | iniBuilds A350 | Ready |
 | iniBuilds A340-300 | Ready |
 | iniBuilds A300-600 | Ready |
-| iniBuilds A380 | Coming when it is on iniManager |
+| iniBuilds A380 (EA and RR) | Ready |
 | PMDG 737-600, -700, -800 and -900 | Ready |
 | PMDG 777-200ER (GE, PW and RR), -200LR, -300ER and 777F | Ready |
 | FSLabs A321neo (LEAP and PW) | Ready, with optional engine wobble |
@@ -38,8 +38,6 @@ Windows may say "Windows protected your PC", because the installer is not signed
 
 ## Credits
 
-A380 3D model for the picture in the installer by [FlyByWire Simulations](https://github.com/flybywiresim/aircraft), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), shown as a simplified grey render.
-
-This is a fan project. It is not made or supported by iniBuilds, PMDG, FSLabs, Aerosoft, Fenix or FlyByWire.
+This is a fan project. It is not made or supported by iniBuilds, PMDG, FSLabs, Aerosoft or Fenix.
 
 The installer uses the Geist font (SIL Open Font License) and Lucide icons (ISC License).
