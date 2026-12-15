@@ -13,8 +13,7 @@ Better wing lights with realistic shadows for Microsoft Flight Simulator 2024.
 | iniBuilds A340-300 | Ready |
 | iniBuilds A300-600 | Ready |
 | iniBuilds A380 | Coming when it is on iniManager |
-| PMDG 737-800 | Ready |
-| PMDG 737-600, -700 and -900 | Included, not tested yet |
+| PMDG 737-600, -700, -800 and -900 | Ready |
 | PMDG 777-200ER (GE, PW and RR), -200LR, -300ER and 777F | Ready |
 | FSLabs A321neo (LEAP and PW) | Ready, with optional engine wobble |
 | Aerosoft A330-900 | Ready, with optional engine wobble |
